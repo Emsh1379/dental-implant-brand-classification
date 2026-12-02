@@ -1,0 +1,12 @@
+hamming_threshold,diff_prefix_image_pairs,resulting_source_groups,groups_merged,cross_fold_pairs_under_rep0
+0,0,1011,0,0
+4,3,1009,2,0
+8,3,1009,2,0
+12,3,1009,2,0
+16,3,1009,2,0
+20,3,1009,2,0
+24,3,1009,2,0
+28,3,1009,2,0
+32,3,1009,2,0
+40,18,996,15,15
+48,158,904,107,124

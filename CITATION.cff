@@ -1,22 +1,33 @@
 cff-version: 1.2.0
-message: "If you use this benchmark or code, please cite it as below, and credit the Roboflow 'Dental implant' dataset (CC BY 4.0)."
-title: "Dental implant brand identification: a leakage-free benchmark (Bego / Bicon / ITI)"
+message: "If you use this benchmark, revision audit scripts, or validation-fitted baselines, please cite this software as below and credit the Roboflow 'Dental implant' dataset (CC BY 4.0)."
+title: "Dental implant brand identification on periapical radiographs: a source-radiograph-level benchmark and audit suite (Bego / Bicon / ITI)"
 type: software
 authors:
+  - family-names: "Savabieh"
+    given-names: "Shekoofeh"
+    orcid: "https://orcid.org/0000-0000-4973-1793"
   - family-names: "Sharifi"
     given-names: "Mohammad Emad"
-version: "1.0"
-date-released: "2026-10-29"
+    orcid: "https://orcid.org/0000-0003-2846-6964"
+  - family-names: "Jamallivani"
+    given-names: "Zeinab"
+version: "1.1"
+date-released: "2026-12-02"
 license: MIT
 repository-code: "https://github.com/Emsh1379/dental-implant-brand-classification"
 url: "https://huggingface.co/datasets/emad2001/dental-implant-brand-benchmark"
+identifiers:
+  - type: doi
+    value: "10.57967/hf/11331"
+    description: "Hugging Face dataset archive (emad2001/dental-implant-brand-classification)"
 keywords:
   - dental implants
   - implant brand identification
   - periapical radiographs
   - data leakage
-  - benchmark
+  - source-radiograph-level benchmark
   - deep learning
+  - calibration
 references:
   - type: dataset
     title: "Dental implant"

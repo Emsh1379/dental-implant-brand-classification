@@ -1,0 +1,306 @@
+{
+  "original_n1590": {
+    "err_clustering": {
+      "vit_b_16_raw_orig_seed0": {
+        "total_errors": 23,
+        "radiographs_with_0_errors": 988,
+        "radiographs_with_1_error": 19,
+        "radiographs_with_ge2_errors": 2,
+        "max_errors_in_one_radiograph": 2
+      },
+      "vit_b_16_raw_orig_seed1": {
+        "total_errors": 28,
+        "radiographs_with_0_errors": 982,
+        "radiographs_with_1_error": 26,
+        "radiographs_with_ge2_errors": 1,
+        "max_errors_in_one_radiograph": 2
+      },
+      "vit_b_16_raw_orig_seed2": {
+        "total_errors": 14,
+        "radiographs_with_0_errors": 996,
+        "radiographs_with_1_error": 12,
+        "radiographs_with_ge2_errors": 1,
+        "max_errors_in_one_radiograph": 2
+      },
+      "vit_b_16_raw_orig_ensemble": {
+        "total_errors": 14,
+        "radiographs_with_0_errors": 995,
+        "radiographs_with_1_error": 14,
+        "radiographs_with_ge2_errors": 0,
+        "max_errors_in_one_radiograph": 1
+      },
+      "vit_b_16_pipeline_orig_seed0": {
+        "total_errors": 38,
+        "radiographs_with_0_errors": 976,
+        "radiographs_with_1_error": 28,
+        "radiographs_with_ge2_errors": 5,
+        "max_errors_in_one_radiograph": 2
+      },
+      "vit_b_16_pipeline_orig_seed1": {
+        "total_errors": 50,
+        "radiographs_with_0_errors": 966,
+        "radiographs_with_1_error": 37,
+        "radiographs_with_ge2_errors": 6,
+        "max_errors_in_one_radiograph": 3
+      },
+      "vit_b_16_pipeline_orig_seed2": {
+        "total_errors": 39,
+        "radiographs_with_0_errors": 973,
+        "radiographs_with_1_error": 33,
+        "radiographs_with_ge2_errors": 3,
+        "max_errors_in_one_radiograph": 2
+      },
+      "vit_b_16_pipeline_orig_ensemble": {
+        "total_errors": 33,
+        "radiographs_with_0_errors": 980,
+        "radiographs_with_1_error": 25,
+        "radiographs_with_ge2_errors": 4,
+        "max_errors_in_one_radiograph": 2
+      },
+      "densenet121_raw_orig_seed0": {
+        "total_errors": 40,
+        "radiographs_with_0_errors": 973,
+        "radiographs_with_1_error": 33,
+        "radiographs_with_ge2_errors": 3,
+        "max_errors_in_one_radiograph": 3
+      },
+      "densenet121_raw_orig_seed1": {
+        "total_errors": 42,
+        "radiographs_with_0_errors": 974,
+        "radiographs_with_1_error": 29,
+        "radiographs_with_ge2_errors": 6,
+        "max_errors_in_one_radiograph": 3
+      },
+      "densenet121_raw_orig_seed2": {
+        "total_errors": 31,
+        "radiographs_with_0_errors": 983,
+        "radiographs_with_1_error": 22,
+        "radiographs_with_ge2_errors": 4,
+        "max_errors_in_one_radiograph": 3
+      },
+      "densenet121_raw_orig_ensemble": {
+        "total_errors": 28,
+        "radiographs_with_0_errors": 986,
+        "radiographs_with_1_error": 20,
+        "radiographs_with_ge2_errors": 3,
+        "max_errors_in_one_radiograph": 4
+      },
+      "densenet121_pipeline_orig_seed0": {
+        "total_errors": 37,
+        "radiographs_with_0_errors": 977,
+        "radiographs_with_1_error": 27,
+        "radiographs_with_ge2_errors": 5,
+        "max_errors_in_one_radiograph": 2
+      },
+      "densenet121_pipeline_orig_seed1": {
+        "total_errors": 36,
+        "radiographs_with_0_errors": 978,
+        "radiographs_with_1_error": 27,
+        "radiographs_with_ge2_errors": 4,
+        "max_errors_in_one_radiograph": 3
+      },
+      "densenet121_pipeline_orig_seed2": {
+        "total_errors": 53,
+        "radiographs_with_0_errors": 966,
+        "radiographs_with_1_error": 33,
+        "radiographs_with_ge2_errors": 10,
+        "max_errors_in_one_radiograph": 2
+      },
+      "densenet121_pipeline_orig_ensemble": {
+        "total_errors": 33,
+        "radiographs_with_0_errors": 981,
+        "radiographs_with_1_error": 23,
+        "radiographs_with_ge2_errors": 5,
+        "max_errors_in_one_radiograph": 2
+      },
+      "vit_b_16_raw_ensemble": {
+        "total_errors": 24,
+        "radiographs_with_0_errors": 989,
+        "radiographs_with_1_error": 17,
+        "radiographs_with_ge2_errors": 3,
+        "max_errors_in_one_radiograph": 3
+      },
+      "vit_b_16_hat_ensemble": {
+        "total_errors": 18,
+        "radiographs_with_0_errors": 992,
+        "radiographs_with_1_error": 16,
+        "radiographs_with_ge2_errors": 1,
+        "max_errors_in_one_radiograph": 2
+      },
+      "densenet121_raw_ensemble": {
+        "total_errors": 20,
+        "radiographs_with_0_errors": 991,
+        "radiographs_with_1_error": 16,
+        "radiographs_with_ge2_errors": 2,
+        "max_errors_in_one_radiograph": 2
+      },
+      "densenet121_hat_ensemble": {
+        "total_errors": 29,
+        "radiographs_with_0_errors": 987,
+        "radiographs_with_1_error": 16,
+        "radiographs_with_ge2_errors": 6,
+        "max_errors_in_one_radiograph": 3
+      },
+      "densenet121_raw384_ensemble": {
+        "total_errors": 25,
+        "radiographs_with_0_errors": 987,
+        "radiographs_with_1_error": 19,
+        "radiographs_with_ge2_errors": 3,
+        "max_errors_in_one_radiograph": 2
+      }
+    },
+    "n_clusters": 1009
+  },
+  "reviewed_n1587": {
+    "err_clustering": {
+      "vit_b_16_raw_orig_seed0": {
+        "total_errors": 21,
+        "radiographs_with_0_errors": 989,
+        "radiographs_with_1_error": 17,
+        "radiographs_with_ge2_errors": 2,
+        "max_errors_in_one_radiograph": 2
+      },
+      "vit_b_16_raw_orig_seed1": {
+        "total_errors": 26,
+        "radiographs_with_0_errors": 983,
+        "radiographs_with_1_error": 24,
+        "radiographs_with_ge2_errors": 1,
+        "max_errors_in_one_radiograph": 2
+      },
+      "vit_b_16_raw_orig_seed2": {
+        "total_errors": 12,
+        "radiographs_with_0_errors": 997,
+        "radiographs_with_1_error": 10,
+        "radiographs_with_ge2_errors": 1,
+        "max_errors_in_one_radiograph": 2
+      },
+      "vit_b_16_raw_orig_ensemble": {
+        "total_errors": 12,
+        "radiographs_with_0_errors": 996,
+        "radiographs_with_1_error": 12,
+        "radiographs_with_ge2_errors": 0,
+        "max_errors_in_one_radiograph": 1
+      },
+      "vit_b_16_pipeline_orig_seed0": {
+        "total_errors": 35,
+        "radiographs_with_0_errors": 978,
+        "radiographs_with_1_error": 25,
+        "radiographs_with_ge2_errors": 5,
+        "max_errors_in_one_radiograph": 2
+      },
+      "vit_b_16_pipeline_orig_seed1": {
+        "total_errors": 48,
+        "radiographs_with_0_errors": 967,
+        "radiographs_with_1_error": 35,
+        "radiographs_with_ge2_errors": 6,
+        "max_errors_in_one_radiograph": 3
+      },
+      "vit_b_16_pipeline_orig_seed2": {
+        "total_errors": 36,
+        "radiographs_with_0_errors": 975,
+        "radiographs_with_1_error": 30,
+        "radiographs_with_ge2_errors": 3,
+        "max_errors_in_one_radiograph": 2
+      },
+      "vit_b_16_pipeline_orig_ensemble": {
+        "total_errors": 30,
+        "radiographs_with_0_errors": 982,
+        "radiographs_with_1_error": 22,
+        "radiographs_with_ge2_errors": 4,
+        "max_errors_in_one_radiograph": 2
+      },
+      "densenet121_raw_orig_seed0": {
+        "total_errors": 38,
+        "radiographs_with_0_errors": 974,
+        "radiographs_with_1_error": 31,
+        "radiographs_with_ge2_errors": 3,
+        "max_errors_in_one_radiograph": 3
+      },
+      "densenet121_raw_orig_seed1": {
+        "total_errors": 40,
+        "radiographs_with_0_errors": 975,
+        "radiographs_with_1_error": 27,
+        "radiographs_with_ge2_errors": 6,
+        "max_errors_in_one_radiograph": 3
+      },
+      "densenet121_raw_orig_seed2": {
+        "total_errors": 28,
+        "radiographs_with_0_errors": 984,
+        "radiographs_with_1_error": 21,
+        "radiographs_with_ge2_errors": 3,
+        "max_errors_in_one_radiograph": 3
+      },
+      "densenet121_raw_orig_ensemble": {
+        "total_errors": 26,
+        "radiographs_with_0_errors": 987,
+        "radiographs_with_1_error": 18,
+        "radiographs_with_ge2_errors": 3,
+        "max_errors_in_one_radiograph": 4
+      },
+      "densenet121_pipeline_orig_seed0": {
+        "total_errors": 35,
+        "radiographs_with_0_errors": 978,
+        "radiographs_with_1_error": 25,
+        "radiographs_with_ge2_errors": 5,
+        "max_errors_in_one_radiograph": 2
+      },
+      "densenet121_pipeline_orig_seed1": {
+        "total_errors": 34,
+        "radiographs_with_0_errors": 978,
+        "radiographs_with_1_error": 26,
+        "radiographs_with_ge2_errors": 4,
+        "max_errors_in_one_radiograph": 2
+      },
+      "densenet121_pipeline_orig_seed2": {
+        "total_errors": 51,
+        "radiographs_with_0_errors": 966,
+        "radiographs_with_1_error": 33,
+        "radiographs_with_ge2_errors": 9,
+        "max_errors_in_one_radiograph": 2
+      },
+      "densenet121_pipeline_orig_ensemble": {
+        "total_errors": 31,
+        "radiographs_with_0_errors": 981,
+        "radiographs_with_1_error": 23,
+        "radiographs_with_ge2_errors": 4,
+        "max_errors_in_one_radiograph": 2
+      },
+      "vit_b_16_raw_ensemble": {
+        "total_errors": 22,
+        "radiographs_with_0_errors": 990,
+        "radiographs_with_1_error": 15,
+        "radiographs_with_ge2_errors": 3,
+        "max_errors_in_one_radiograph": 3
+      },
+      "vit_b_16_hat_ensemble": {
+        "total_errors": 16,
+        "radiographs_with_0_errors": 993,
+        "radiographs_with_1_error": 14,
+        "radiographs_with_ge2_errors": 1,
+        "max_errors_in_one_radiograph": 2
+      },
+      "densenet121_raw_ensemble": {
+        "total_errors": 18,
+        "radiographs_with_0_errors": 992,
+        "radiographs_with_1_error": 14,
+        "radiographs_with_ge2_errors": 2,
+        "max_errors_in_one_radiograph": 2
+      },
+      "densenet121_hat_ensemble": {
+        "total_errors": 27,
+        "radiographs_with_0_errors": 987,
+        "radiographs_with_1_error": 16,
+        "radiographs_with_ge2_errors": 5,
+        "max_errors_in_one_radiograph": 3
+      },
+      "densenet121_raw384_ensemble": {
+        "total_errors": 24,
+        "radiographs_with_0_errors": 987,
+        "radiographs_with_1_error": 18,
+        "radiographs_with_ge2_errors": 3,
+        "max_errors_in_one_radiograph": 2
+      }
+    },
+    "n_clusters": 1008
+  }
+}

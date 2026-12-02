@@ -1,0 +1,158 @@
+{
+  "subgroups": {
+    "lamiaa_same_source_family": {
+      "n_radiographs": 3,
+      "n_augmented_images": 18,
+      "n_crops": 18,
+      "radiograph_ids": [
+        "bego-40",
+        "bego-51",
+        "bego-52"
+      ]
+    },
+    "user_periapical": {
+      "n_radiographs": 10,
+      "n_crops": 16,
+      "crops_per_radiograph": {
+        "ubego-00": 2,
+        "ubego-01": 2,
+        "ubego-02": 2,
+        "ubego-03": 3,
+        "ubego-04": 2,
+        "ubego-05": 1,
+        "ubego-06": 1,
+        "ubego-07": 1,
+        "ubego-08": 1,
+        "ubego-09": 1
+      }
+    },
+    "user_panoramic": {
+      "n_radiographs": 3,
+      "n_crops": 26,
+      "crops_per_radiograph": {
+        "upano-00": 4,
+        "upano-01": 14,
+        "upano-02": 8
+      }
+    }
+  },
+  "reported_subgroup_cis": [
+    {
+      "subgroup": "lamiaa_same_source_family",
+      "model_arm": "standard_seed0_mean5folds",
+      "correct": 18,
+      "total_crops": 18,
+      "n_radiographs": 3,
+      "recall": 1.0,
+      "clopper_pearson_95_lo": 0.8147,
+      "clopper_pearson_95_hi": 1.0,
+      "wilson_95_lo": 0.8241,
+      "wilson_95_hi": 1.0,
+      "clustering_note": "Crops clustered within 3 radiographs; crop-level binomial CIs underestimate radiograph-level uncertainty."
+    },
+    {
+      "subgroup": "user_periapical",
+      "model_arm": "standard_seed0_mean5folds",
+      "correct": 6,
+      "total_crops": 16,
+      "n_radiographs": 10,
+      "recall": 0.375,
+      "clopper_pearson_95_lo": 0.152,
+      "clopper_pearson_95_hi": 0.6457,
+      "wilson_95_lo": 0.1848,
+      "wilson_95_hi": 0.6136,
+      "clustering_note": "Crops clustered within 10 radiographs; crop-level binomial CIs underestimate radiograph-level uncertainty."
+    },
+    {
+      "subgroup": "user_periapical",
+      "model_arm": "rescale_seed0",
+      "correct": 7,
+      "total_crops": 16,
+      "n_radiographs": 10,
+      "recall": 0.4375,
+      "clopper_pearson_95_lo": 0.1975,
+      "clopper_pearson_95_hi": 0.7012,
+      "wilson_95_lo": 0.231,
+      "wilson_95_hi": 0.6682,
+      "clustering_note": "Crops clustered within 10 radiographs; crop-level binomial CIs underestimate radiograph-level uncertainty."
+    },
+    {
+      "subgroup": "user_periapical",
+      "model_arm": "rescale_seed1",
+      "correct": 6,
+      "total_crops": 16,
+      "n_radiographs": 10,
+      "recall": 0.375,
+      "clopper_pearson_95_lo": 0.152,
+      "clopper_pearson_95_hi": 0.6457,
+      "wilson_95_lo": 0.1848,
+      "wilson_95_hi": 0.6136,
+      "clustering_note": "Crops clustered within 10 radiographs; crop-level binomial CIs underestimate radiograph-level uncertainty."
+    },
+    {
+      "subgroup": "user_periapical",
+      "model_arm": "rescale_seed2",
+      "correct": 7,
+      "total_crops": 16,
+      "n_radiographs": 10,
+      "recall": 0.4375,
+      "clopper_pearson_95_lo": 0.1975,
+      "clopper_pearson_95_hi": 0.7012,
+      "wilson_95_lo": 0.231,
+      "wilson_95_hi": 0.6682,
+      "clustering_note": "Crops clustered within 10 radiographs; crop-level binomial CIs underestimate radiograph-level uncertainty."
+    },
+    {
+      "subgroup": "user_panoramic",
+      "model_arm": "standard_seed0_mean5folds",
+      "correct": 1,
+      "total_crops": 26,
+      "n_radiographs": 3,
+      "recall": 0.0385,
+      "clopper_pearson_95_lo": 0.001,
+      "clopper_pearson_95_hi": 0.1964,
+      "wilson_95_lo": 0.0068,
+      "wilson_95_hi": 0.1889,
+      "clustering_note": "Crops clustered within 3 radiographs; crop-level binomial CIs underestimate radiograph-level uncertainty."
+    },
+    {
+      "subgroup": "user_panoramic",
+      "model_arm": "rescale_seed0",
+      "correct": 7,
+      "total_crops": 26,
+      "n_radiographs": 3,
+      "recall": 0.2692,
+      "clopper_pearson_95_lo": 0.1157,
+      "clopper_pearson_95_hi": 0.4779,
+      "wilson_95_lo": 0.137,
+      "wilson_95_hi": 0.4608,
+      "clustering_note": "Crops clustered within 3 radiographs; crop-level binomial CIs underestimate radiograph-level uncertainty."
+    },
+    {
+      "subgroup": "user_panoramic",
+      "model_arm": "rescale_seed1",
+      "correct": 3,
+      "total_crops": 26,
+      "n_radiographs": 3,
+      "recall": 0.1154,
+      "clopper_pearson_95_lo": 0.0245,
+      "clopper_pearson_95_hi": 0.3015,
+      "wilson_95_lo": 0.04,
+      "wilson_95_hi": 0.2898,
+      "clustering_note": "Crops clustered within 3 radiographs; crop-level binomial CIs underestimate radiograph-level uncertainty."
+    },
+    {
+      "subgroup": "user_panoramic",
+      "model_arm": "rescale_seed2",
+      "correct": 3,
+      "total_crops": 26,
+      "n_radiographs": 3,
+      "recall": 0.1154,
+      "clopper_pearson_95_lo": 0.0245,
+      "clopper_pearson_95_hi": 0.3015,
+      "wilson_95_lo": 0.04,
+      "wilson_95_hi": 0.2898,
+      "clustering_note": "Crops clustered within 3 radiographs; crop-level binomial CIs underestimate radiograph-level uncertainty."
+    }
+  ]
+}
