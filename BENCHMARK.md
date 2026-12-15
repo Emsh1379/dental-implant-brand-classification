@@ -15,8 +15,8 @@ used by several 2023–2025 studies. Published results on it range from 98 to 99
 * **5 folds, grouped by source radiograph** (`benchmark/folds.json`, rep 0; scikit-learn `StratifiedGroupKFold`, stratified by brand).
   All augmented copies and near-duplicates of a radiograph stay in the same fold (minimum cross-split dHash distance across all 5 primary folds ≥33 bits; 0 overlap across all 15 partitions in reps 0–2).
 * Fold k: train on `train`, select epochs / calibration temperatures / deferral thresholds strictly on `val` (primary crops of ~1/6 of the training groups, with validation groups and their augmented copies excluded from training), test on `test`.
-* **Primary Test Set (`n = 1,590`) = one primary crop per implant of each test radiograph** (76 Bego, 934 Bicon, 580 ITI across 1,009 groups, of which 337 groups [33.4%] contain ≥2 implants totaling 918/1,590 [57.7%] implants). Every primary implant is tested once over the 5 folds. *(In exploratory unblinded clinical review, 3 invalid Bicon entries—1 empty 1-px box and 2 morphologically suspected mislabels—yield an exploratory `n = 1,587` sensitivity set; `n = 1,590` remains primary.)*
-* Because implants cluster within radiographs, report **stratified source-radiograph-cluster bootstrap 95% CIs** (`B = 10,000` resamples) for accuracy, macro-F1, Bego recall, and between-model differences (`revision_v1.1/scripts/revision_cpu_analyses.py`).
+* **Primary Test Set (`n = 1,590`) = one primary crop per implant of each test radiograph** (76 Bego, 934 Bicon, 580 ITI across 1,009 groups, of which 337 groups [33.4%] contain ≥2 implants totaling 918/1,590 [57.7%] implants). Every primary implant is tested once over the 5 folds. *(In exploratory unblinded clinical review, 3 flagged Bicon entries—1 confirmed empty 1-px annotation box and 2 morphologically suspected mislabels—yield an exploratory `n = 1,587` sensitivity set; `n = 1,590` remains primary.)*
+* Because implants cluster within radiographs, report **stratified source-radiograph-cluster bootstrap 95% CIs** (`B = 10,000` resamples) as the primary comparison for accuracy, macro-F1, Bego recall, and between-model differences (`revision_v1.1/scripts/revision_cpu_analyses.py`), with radiograph-level paired tests as complementary sensitivity analyses.
 * Do not use reference bounding boxes at test time for anything except cropping (a box-derived mask leaks the label location). End-to-end automated workflows must also account for localization (YOLO11n / RF-DETR).
 
 ## Files (`benchmark/`)
@@ -34,16 +34,16 @@ See [`revision_v1.1/`](revision_v1.1/) for cluster-bootstrap CIs, strictly valid
 
 | method | input | accuracy (95% CI) | macro-F1 (95% CI) | Bego recall (95% CI) | notes |
 |---|---|---|---|---|---|
-| **ViT-B/16, 3-seed ensemble** | crops 224 | **0.991** (`0.986–0.996`) | **0.972** (`0.957–0.986`) | **0.961** (`0.914–1.000`) | probabilities averaged over 3 seeds (14 errors) |
-| **ViT-B/16, 3-seed mean** | crops 224 | 0.986 (`0.982–0.991`) | 0.956 (`0.941–0.971`) | 0.912 (`0.859–0.960`) | mean across 3 seeds × 5 folds |
-| **DenseNet121, 3-seed ensemble** | crops 224 | 0.982 (`0.974–0.990`) | 0.953 (`0.930–0.973`) | 0.934 (`0.863–0.987`) | probabilities averaged over 3 seeds (28 errors) |
-| DenseNet121, 3-seed mean | crops 224 | 0.976 (`0.969–0.983`) | 0.935 (`0.915–0.954`) | 0.930 (`0.866–0.982`) | mean across 3 seeds × 5 folds |
-| ViT-B/16 (retrained w/ val deferral) | crops 224 | 0.993 accepted | 0.976 accepted | 0.944 accepted | prospective `val q(0.95)`: 93.6% cov (`102/1590` def, 41.2% err cut; all 4 Bego err confident) |
-| DenseNet121 (retrained w/ val deferral) | crops 224 | 0.992 accepted | 0.973 accepted | 0.957 accepted | prospective `val q(0.95)`: 92.9% cov (`113/1590` def, 53.8% err cut; 3/6 Bego err deferred) |
+| **ViT-B/16, 3-seed ensemble** (original) | crops 224 | **0.991** (`0.986–0.996`) | **0.972** (`0.957–0.986`) | **0.961** (`0.914–1.000`) | probabilities averaged over 3 seeds (14 errors) |
+| **ViT-B/16, 3-seed mean** (original) | crops 224 | 0.986 (`0.982–0.991`) | 0.956 (`0.941–0.971`) | 0.912 (`0.859–0.960`) | mean across 3 seeds × 5 folds |
+| **DenseNet121, 3-seed ensemble** (original) | crops 224 | 0.982 (`0.974–0.990`) | 0.953 (`0.930–0.973`) | 0.934 (`0.863–0.987`) | probabilities averaged over 3 seeds (28 errors) |
+| DenseNet121, 3-seed mean (original) | crops 224 | 0.976 (`0.969–0.983`) | 0.935 (`0.915–0.954`) | 0.930 (`0.866–0.982`) | mean across 3 seeds × 5 folds |
+| ViT-B/16 (retrained w/ val deferral) | crops 224 | 0.993 accepted | 0.976 accepted | 0.944 accepted | retrospective `val q(0.95)`: 93.6% cov (`102/1590` def, 41.2% of 17 err cut; all 4 Bego err confident) |
+| DenseNet121 (retrained w/ val deferral) | crops 224 | 0.992 accepted | 0.973 accepted | 0.957 accepted | retrospective `val q(0.95)`: 92.9% cov (`113/1590` def, 53.8% of 26 err cut; 3/6 Bego err deferred) |
 | Tiryaki et al. adaptation (5-CNN vote) | tight crops 224 | 0.967 (`0.955–0.977`) | 0.918 (`0.888–0.945`) | 0.750 (`0.641–0.851`) | panoramic-to-periapical adaptation |
 | Lashaki et al. 3-brand extension (VGG-16) | whole image 128 | 0.841 | 0.753 | 0.488 | 3-brand extension absent from original study (vs `0.978` on faithful binary Bicon vs Bego) |
 
 Automated localization (`n = 1,590`, single seed): one-stage `YOLO11n` accuracy `0.964` / macro-F1 `0.903` / Bego recall `0.697`; one-stage `RF-DETR Small` `0.969` / `0.915` / `0.750`; two-stage `YOLO11n → DenseNet121 (384 px)` **`0.977 / 0.950 / 0.961`**; `RF-DETR Small → DenseNet121` **`0.974 / 0.944 / 0.961`**.
 
 ## Citation
-See `CITATION.cff` (version `1.1`). Please also credit the source dataset: Roboflow Universe, "Dental implant" (`dental-implant-nyw2h`), CC BY 4.0.
+See `CITATION.cff` (version `1.2`). Please also credit the source dataset: Roboflow Universe, "Dental implant" (`dental-implant-nyw2h`), CC BY 4.0.

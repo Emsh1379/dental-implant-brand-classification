@@ -1,6 +1,6 @@
-# Release v1.1 — Major Revision Audits, Cluster-Bootstrap Inference & Validation-Fitted Reliability
+# Revisions v1.1–v1.2 — Audits, Cluster-Bootstrap Inference & Validation-Fitted Reliability
 
-This directory archives the reproducibility scripts, statistical audit tables, independent code-verification report, and validation-fitted calibration/deferral summaries supporting **v1.1** (`CPS-D-26-01108` major revision).
+This directory archives the reproducibility scripts, statistical audit tables, independent code-verification report, and validation-fitted calibration/deferral summaries supporting **v1.1–v1.2** (`CPS-D-26-01108R1` → `R2` minor revision harmonization).
 
 ## Scripts (`scripts/`)
 1. `revision_cpu_analyses.py` — Perceptual-hash (`256-bit dHash`) threshold sensitivity sweep (`4–32` bits), cross-split duplication audits across all 15 partitions (`3 reps × 5 folds`), multi-implant clustering diagnostics (`337 / 1,009` groups), `10,000`-resample stratified source-radiograph-cluster bootstrap CIs and paired differences on primary (`n = 1,590`) and exploratory sensitivity (`n = 1,587`) labels, protocol separation (Lashaki binary reproduction vs. 3-brand extension, Tekis `lamiaa v3`, Tiryaki), and Clopper-Pearson 95% CIs for external Bego subgroups.

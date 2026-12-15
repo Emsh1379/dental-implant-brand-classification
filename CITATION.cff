@@ -5,14 +5,14 @@ type: software
 authors:
   - family-names: "Savabieh"
     given-names: "Shekoofeh"
-    orcid: "https://orcid.org/0000-0000-4973-1793"
+    orcid: "https://orcid.org/0009-0000-4973-1793"
   - family-names: "Sharifi"
     given-names: "Mohammad Emad"
     orcid: "https://orcid.org/0000-0003-2846-6964"
   - family-names: "Jamallivani"
     given-names: "Zeinab"
-version: "1.1"
-date-released: "2026-12-02"
+version: "1.2"
+date-released: "2026-12-16"
 license: MIT
 repository-code: "https://github.com/Emsh1379/dental-implant-brand-classification"
 url: "https://huggingface.co/datasets/emad2001/dental-implant-brand-benchmark"
