@@ -10,7 +10,7 @@ Computes and saves structured verification artifacts in outputs/:
   4. Comment 5 (diagnostic OOF baseline): Class-specific deferral & residual errors at 95%/90%
      observed coverage on existing OOF predictions (for contrast with validation-fitted rules).
   5. Comment 7: Protocol reproductions vs adaptations summary & Tiryaki 5-CNN cluster CIs.
-  6. Comment 10: 60 external Bego crops provenance, clustering, and exact Clopper-Pearson/Wilson CIs.
+  6. Same-source-family lamiaa/implant-recognition v3 (CC BY 4.0) Bego crops provenance, clustering, and exact Clopper-Pearson/Wilson CIs.
 """
 import glob
 import json
@@ -820,9 +820,9 @@ def wilson_ci(k: int, n: int, z: float = 1.959963984540054) -> tuple[float, floa
 
 
 def audit_external_bego() -> None:
-    print("=== 4. 60 External Bego Crops Audit ===")
+    print("=== 4. Same-Source-Family Bego Crops Audit (lamiaa v3, CC BY 4.0) ===")
     subgroups = {}
-    # 1. lamiaa
+    # lamiaa/implant-recognition v3 (CC BY 4.0, same Roboflow source family)
     lam_files = sorted(glob.glob(str(BACKUP / "extra_labels" / "lamiaa" / "labels" / "*.txt")))
     lam_sources = sorted({Path(f).name.split("_jpg.rf.")[0] for f in lam_files})
     lam_boxes = sum(len([l for l in open(f).read().splitlines() if l.strip()]) for f in lam_files)
@@ -832,27 +832,10 @@ def audit_external_bego() -> None:
         "n_crops": lam_boxes,
         "radiograph_ids": lam_sources,
     }
-    # 2. user_periapical & user_panoramic
-    for name in ("user_periapical", "user_panoramic"):
-        files = sorted(glob.glob(str(BACKUP / "extra_labels" / name / "labels" / "*.txt")))
-        per_rad = {Path(f).stem: len([l for l in open(f).read().splitlines() if l.strip()]) for f in files}
-        subgroups[name] = {
-            "n_radiographs": len(files),
-            "n_crops": sum(per_rad.values()),
-            "crops_per_radiograph": per_rad,
-        }
 
-    # Exact binomial CIs for reported subgroup numerators/denominators (from S2 Experiment Reports)
+    # Exact binomial CIs for CC BY 4.0 same-source-family check (18/18 across 3 radiographs)
     reported = [
         ("lamiaa_same_source_family", "standard_seed0_mean5folds", 18, 18, 3),
-        ("user_periapical", "standard_seed0_mean5folds", 6, 16, 10),
-        ("user_periapical", "rescale_seed0", 7, 16, 10),
-        ("user_periapical", "rescale_seed1", 6, 16, 10),
-        ("user_periapical", "rescale_seed2", 7, 16, 10),
-        ("user_panoramic", "standard_seed0_mean5folds", 1, 26, 3),
-        ("user_panoramic", "rescale_seed0", 7, 26, 3),
-        ("user_panoramic", "rescale_seed1", 3, 26, 3),
-        ("user_panoramic", "rescale_seed2", 3, 26, 3),
     ]
     ci_rows = []
     for sg, model_arm, k, n, n_rad in reported:

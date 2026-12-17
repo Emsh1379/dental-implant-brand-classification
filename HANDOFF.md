@@ -19,10 +19,9 @@
 * `backup/ts_results/`, `backup/ts_report/`, `backup/results_ts/` – two-stage and box-jitter results, and the 5 retrained DenseNet121 raw384 jobs
 * `backup/results_seeds/`, `backup/report_seeds/` – seeds 1 and 2 (35 jobs each), same-seed control re-runs (`s0_rerun384`, `s1_rerun224`, `s2_rerun224`) and the 3-seed analysis
 * `backup/results_orig/`, `backup/report_orig/` – DenseNet121 / ViT-B/16 on the original images (raw_orig, pipeline_orig), 3 seeds
-* `backup/results_trainplus*/`, `backup/report_trainplus*/` – extra Bego training data (user images; + panoramics)
 * `backup/results_external/`, `backup/report_external/`, `backup/external_match/` – OII-DS / Zenodo / Mendeley candidate search and retraining (CSV + review sheets)
 * `backup/results_paper_pipeline/`, `backup/report_paper_pipeline/` – Tiryaki et al. 2023 pipeline (5 CNNs + fusion, angle regression), grouped and random split
-* `backup/extra_labels/` – auto-labels (YOLO txt + COCO) of the extra Bego images; the images themselves are only on Hugging Face (internet-sourced)
+* `backup/extra_labels/lamiaa/` – YOLO txt labels of the 18 non-overlapping `lamiaa/implant-recognition` v3 (`CC BY 4.0`) Bego crops
 * `backup/det_report/` – detection summary (`summary.csv`, `per_fold.csv`, `comparisons.csv`)
 * `FINAL_SUMMARY.md` (start here for the paper), `RESULTS_SEEDS.md`, `RESULTS.md`, `RESULTS_ROUND2.md`, `RESULTS_AUC.md`, `RESULTS_DETECTION.md`, `RESULTS_TWO_STAGE.md`, `PREVIOUS_vs_NEW.md`, `COMPARISON_WITH_PAPER.md`
 
@@ -57,7 +56,6 @@
    Then: `python dental_cls/analyze_seeds.py --results backup/results backup/results2 backup/results_seeds/s1 backup/results_seeds/s2 --out backup/report_seeds`
 8. Done (2026-10-25), see `RESULTS_ORIGINAL.md`: original Roboflow images (no super-resolution) for DenseNet121 and ViT-B/16, raw and pipeline, 3 seeds (60 jobs).
    `python prep_orig.py` (needs `ROBOFLOW_API_KEY`, `raw.npy`, `meta.csv`), then `train_cv.py --versions raw_orig pipeline_orig`, then `analyze_seeds.py --set orig`.
-9. Done (2026-10-27), `RESULTS_EXTRA_BEGO.md`: 18 lamiaa images + 10 user periapicals + 3 user panoramics (auto-labelled Bego) as training-only data – no reliable gain.
 10. Done (2026-10-27), `RESULTS_EXTERNAL.md`: pseudo-label search in OII-DS, Zenodo 15487430, Mendeley x4gr6mmwy4 (`match_oii.py`); retraining with 179 candidates – worse.
     OII-DS candidates are in numbered review sheets (Hugging Face `oii_match/review_*.jpg`) if a clinician wants to confirm them.
 11. Done (2026-10-27), `RESULTS_PAPER_PIPELINE.md`: Tiryaki et al. pipeline (`prep_paper.py`, `train_paper.py`, `analyze_paper.py`).

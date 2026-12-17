@@ -1,7 +1,7 @@
 # Final summary – dental implant brand classification benchmark
 
 Benchmark release: `BENCHMARK.md` (folds, crop table, evaluator, baselines; data on Hugging Face emad2001/dental-implant-brand-benchmark).
-Details: `RESULTS_PROTOCOLS.md` (three published protocols, leaky vs leakage-free), `RESULTS_OPENSET_CALIBRATION.md` (unknown brands, calibration, deferral), `RESULTS_SYNTHETIC.md` (diffusion augmentation), `RESULTS_ORIGINAL.md` (original Roboflow images – the raw baseline), `RESULTS_PAPER_PIPELINE.md` (Tiryaki et al. 2023 pipeline reproduced; random vs grouped split), `RESULTS_EXTRA_BEGO.md` and `RESULTS_EXTERNAL.md` (extra / external training data), `RESULTS.md` (round 1), `RESULTS_ROUND2.md` (ablation, resolution), `RESULTS_AUC.md` (per-brand AUC), `RESULTS_SEEDS.md` (3 training seeds – read this before quoting single-seed numbers),
+Details: `RESULTS_PROTOCOLS.md` (three published protocols, leaky vs leakage-free), `RESULTS_OPENSET_CALIBRATION.md` (unknown brands, calibration, deferral), `RESULTS_SYNTHETIC.md` (diffusion augmentation), `RESULTS_ORIGINAL.md` (original Roboflow images – the raw baseline), `RESULTS_PAPER_PIPELINE.md` (Tiryaki et al. 2023 pipeline reproduced; random vs grouped split), `RESULTS_EXTERNAL.md` (public-dataset pseudo-labelled candidate experiments), `RESULTS.md` (round 1), `RESULTS_ROUND2.md` (ablation, resolution), `RESULTS_AUC.md` (per-brand AUC), `RESULTS_SEEDS.md` (3 training seeds – read this before quoting single-seed numbers),
 `RESULTS_DETECTION.md` (detectors), `RESULTS_TWO_STAGE.md` (detector → classifier, box jitter), `COMPARISON_WITH_PAPER.md`, `PREVIOUS_vs_NEW.md`.
 
 ## Setup
@@ -70,7 +70,7 @@ Detection quality: mAP50 0.887 ± 0.033 (YOLO11n) and 0.900 ± 0.020 (RF-DETR Sm
    98.4 % accuracy / 0.960 macro-F1 with a random crop-level split like theirs, but 96.6 % / 0.916 (Bego sensitivity 0.88 → 0.76) with patient-grouped folds.
    Under the grouped split our recipe is clearly better (ViT-B/16 0.954 macro-F1, Bego recall 0.915 vs 0.927 / 0.81 for their best model).
    Their implant-angle regression also transfers: median error 3.1°, 93 % within 10° (automatic angle labels; RMSE 7.9° vs their 2.91° with hand labels).
-11. **More data from other sources did not help.** Auto-labelled Bego images (internet periapicals, panoramics) and pseudo-labelled candidates from three public
+11. **More data from public datasets did not help.** Pseudo-labelled candidates from three public
    datasets (OII-DS, Zenodo, Mendeley) never improved the best model; external candidates made ViT-B/16 significantly worse (ensemble McNemar p = 0.039).
    Panoramic / CT implant crops are mostly out of distribution for periapical models.
 

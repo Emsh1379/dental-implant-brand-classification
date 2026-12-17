@@ -45,7 +45,7 @@ Paired differences (Δ = with − without):
    (lower in all 3 seeds), its seed ensemble is significantly worse (p = 0.039), and Bego recall drops for both models. DenseNet121 is unchanged.
 2. Even ITI recall does not improve although 162 ITI-like crops were added. The candidates are from a different image type (CT / panoramic, low resolution,
    no 15 % context margin) and their brand is unverified; many may be other brands that resemble ITI.
-3. Together with `RESULTS_EXTRA_BEGO.md`: none of the extra-data experiments (user Bego periapicals, panoramics, public-dataset candidates) improved the best model.
+3. None of the extra public-dataset candidate experiments improved the best model.
    Recommendation: keep the benchmark on the original 1,011 radiographs. If external data is used at all, only clinician-confirmed periapical images.
 
 Files on Hugging Face: `results_external/s0–s2` (30 jobs), `report_external/` (`comparison.csv`, `per_run.csv`), `oii_match/`, `zenodo_match/`, `mendeley_match/`.
